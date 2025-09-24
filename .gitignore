@@ -1,0 +1,47 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+/dist/
+/build/
+.cache/
+.temp/
+
+# Vite
+.vite/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Coverage
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Tooling caches
+.eslintcache
+.turbo/
+.vercel/
+
+# Databases (local)
+*.sqlite
+*.db
